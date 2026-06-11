@@ -7,6 +7,8 @@ detection, timelines, and prose summaries.
 Built for the **Skill-to-Agent Dual Cascade Hackathon** on Pharos × Anvita
 Flow (Phase 1: Skill Hackathon, June 8 – June 15, 2026).
 
+**Live demo:** https://zo0ay2eytc2b.space.minimax.io
+
 ---
 
 ## What problem does this solve?
