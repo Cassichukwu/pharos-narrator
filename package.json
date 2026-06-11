@@ -1,0 +1,41 @@
+{
+  "name": "pharos-narrator",
+  "version": "0.1.0",
+  "description": "A Node.js Skill for AI Agents on Pharos — turns raw on-chain Transfer events into human-readable stories with archetypes, timelines, and prose summaries. Zero npm deps, Node 18+ only.",
+  "type": "module",
+  "main": "SKILL.md",
+  "bin": {
+    "pharos-narrator-report": "scripts/narrator-report.js",
+    "pharos-narrator-extract": "scripts/narrator-extract.js"
+  },
+  "scripts": {
+    "extract": "node scripts/narrator-extract.js",
+    "categorize": "node scripts/narrator-categorize.js",
+    "timeline": "node scripts/narrator-timeline.js",
+    "archetype": "node scripts/narrator-archetype.js",
+    "counterparties": "node scripts/narrator-counterparties.js",
+    "summary": "node scripts/narrator-summary.js",
+    "export": "node scripts/narrator-export.js",
+    "report": "node scripts/narrator-report.js",
+    "test": "node tests/test-narrator.js"
+  },
+  "keywords": [
+    "pharos",
+    "agent",
+    "skill",
+    "anvita",
+    "web3",
+    "ai",
+    "on-chain",
+    "narrative",
+    "archetype",
+    "storytelling",
+    "mcp"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "license": "MIT-0"
+}

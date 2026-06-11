@@ -1,0 +1,53 @@
+{
+  "wallet": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb0",
+  "network": "atlantic-testnet",
+  "builtAt": "2026-06-10T14:32:11.000Z",
+  "archetype": {
+    "primary": {
+      "id": "defi-power-user",
+      "name": "DeFi power user",
+      "icon": "💱",
+      "description": "Heavy DEX + lending activity, rebalances positions regularly.",
+      "confidence": 0.87,
+      "matched": true
+    },
+    "runners": [
+      { "id": "bridge-heavy", "name": "Cross-chain bridge user", "icon": "🌉", "confidence": 0.42 },
+      { "id": "casual-user", "name": "Casual user", "icon": "👤", "confidence": 0.20 }
+    ]
+  },
+  "stats": {
+    "eventCount": 412,
+    "inboundCount": 273,
+    "outboundCount": 139,
+    "uniqueTokens": 18,
+    "uniqueCounterparties": 47,
+    "firstBlock": 23800000,
+    "lastBlock": 23970000,
+    "blockSpan": 170000,
+    "categoryCounts": {
+      "dex": 187,
+      "lending": 96,
+      "bridge": 42,
+      "transfer": 71,
+      "mint": 8,
+      "burn": 8
+    }
+  },
+  "summary": "0x742d…bEb0 is a DeFi power user — 412 transactions across 18 tokens, dominated by DEX swaps (187) and lending positions (96) on 0x1234…5678 (47 tx) and 0x9abc…def0 (23 tx). Active over ~24 days. Funded primarily by 0xfa1c…1234 (62% of inbound).",
+  "summaryMode": "template",
+  "counterparties": [
+    { "address": "0x1234567890123456789012345678901234567890", "in": 32, "out": 15, "total": 47 },
+    { "address": "0x9abcdef0123456789abcdef0123456789abcdef0", "in": 11, "out": 12, "total": 23 },
+    { "address": "0xfa1c0000000000000000000000000000000fa1c", "in": 18, "out": 0, "total": 18 },
+    { "address": "0x1111222233334444555566667777888899990000", "in": 9, "out": 6, "total": 15 },
+    { "address": "0xaaaabbbbccccddddeeeeffff0000111122223333", "in": 7, "out": 5, "total": 12 }
+  ],
+  "timeline": [
+    { "blockNumber": 23970000, "direction": "in", "category": "dex", "value": "500000000", "token": "0x1234567890123456789012345678901234567890" },
+    { "blockNumber": 23968000, "direction": "out", "category": "lending", "value": "1000000000", "token": "0x9abcdef0123456789abcdef0123456789abcdef0" },
+    { "blockNumber": 23965000, "direction": "in", "category": "bridge", "value": "2500000000", "token": "0xfa1c0000000000000000000000000000000fa1c" },
+    { "blockNumber": 23962000, "direction": "out", "category": "dex", "value": "750000000", "token": "0x1234567890123456789012345678901234567890" },
+    { "blockNumber": 23960000, "direction": "in", "category": "dex", "value": "320000000", "token": "0x9abcdef0123456789abcdef0123456789abcdef0" }
+  ]
+}

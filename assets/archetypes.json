@@ -1,0 +1,88 @@
+{
+  "version": "0.1.0",
+  "lastUpdated": "2026-06-11",
+  "description": "Wallet archetypes detected by the Narrator. Each archetype has a rule (set of conditions on tagged events) and a prose template.",
+  "archetypes": [
+    {
+      "id": "defi-power-user",
+      "name": "DeFi power user",
+      "icon": "💱",
+      "description": "Heavy DEX + lending activity, regular rebalancing, long history.",
+      "rule": {
+        "minEvents": 20,
+        "minCategories": { "dex": 3, "lending": 1 },
+        "minDaysActive": 14,
+        "maxCounterpartyConcentration": 0.6
+      },
+      "summaryTemplate": "{wallet} is a DeFi power user — {txCount} transactions across {categories} over {days} days. Heavy interaction with {topDex} and {topLending}. Looks like an active trader or yield farmer."
+    },
+    {
+      "id": "airdrop-farmer",
+      "name": "Airdrop farmer",
+      "icon": "🌾",
+      "description": "Many small inbound transfers from a single distributor, often churning new addresses.",
+      "rule": {
+        "minEvents": 10,
+        "minFunderConcentration": 0.7,
+        "minAirdropDistributorEvents": 5
+      },
+      "summaryTemplate": "{wallet} looks like an airdrop farmer — {pctInbound}% of inbound value comes from a single funder ({funder}). {txCount} inbound events, mostly small. Likely Sybil-style behavior — verify the funder before interacting."
+    },
+    {
+      "id": "dao-treasury",
+      "name": "DAO treasury",
+      "icon": "🏛️",
+      "description": "Large, regular inbound transfers from a multisig; outbound to many grantees.",
+      "rule": {
+        "minEvents": 30,
+        "minMultisigInflows": 3,
+        "minUniqueOutbound": 10,
+        "maxOutboundConcentration": 0.2
+      },
+      "summaryTemplate": "{wallet} looks like a DAO treasury — receives regular inflows from {funder} (likely a multisig) and distributes to {uniqueOutbound}+ unique addresses. Total distributed: ~{totalOut} PHRS over {days} days."
+    },
+    {
+      "id": "nft-collector",
+      "name": "NFT collector",
+      "icon": "🖼️",
+      "description": "Heavy NFT marketplace activity, holds many unique tokens.",
+      "rule": {
+        "minEvents": 10,
+        "minNftMarketplaceEvents": 5
+      },
+      "summaryTemplate": "{wallet} is an NFT collector — {nftEvents} marketplace interactions over {days} days. Active on {marketplaces}."
+    },
+    {
+      "id": "casual-user",
+      "name": "Casual user",
+      "icon": "👤",
+      "description": "Few transactions, low value, no clear pattern.",
+      "rule": {
+        "maxEvents": 20,
+        "maxCategories": 2
+      },
+      "summaryTemplate": "{wallet} is a casual user — only {txCount} transactions, mostly simple transfers. {firstSeen} to {lastSeen} ({days} days active)."
+    },
+    {
+      "id": "bridge-heavy",
+      "name": "Cross-chain bridge user",
+      "icon": "🌉",
+      "description": "Frequent bridge activity, often moving the same value across chains.",
+      "rule": {
+        "minEvents": 10,
+        "minBridgeEvents": 5,
+        "minBridgeRatio": 0.3
+      },
+      "summaryTemplate": "{wallet} is a cross-chain power user — {bridgeEvents} bridge transfers ({bridgePct}% of total). Likely an active multi-chain operator."
+    },
+    {
+      "id": "unknown",
+      "name": "Unclassified",
+      "icon": "❓",
+      "description": "No archetype rule matched.",
+      "rule": {},
+      "summaryTemplate": "{wallet} doesn't match any clear archetype — {txCount} transactions across {categories}. Could be a new wallet, a one-off interaction, or a pattern not yet captured by our rules."
+    }
+  ],
+  "confidenceScoring": "Archetype is the top match by rule; confidence is the fraction of conditions satisfied."
+}

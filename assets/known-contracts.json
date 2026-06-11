@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "lastUpdated": "2026-06-11",
+  "description": "Labeled Pharos contracts used by the Narrator to categorize activity. Maintainers add entries as the ecosystem grows.",
+  "contracts": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "name": "Zero Address",
+      "category": "mint",
+      "note": "Mint / burn sentinel."
+    },
+    {
+      "address": "0x000000000000000000000000000000000000dEaD",
+      "name": "Dead Address",
+      "category": "burn",
+      "note": "Commonly used as a burn sink."
+    }
+  ],
+  "categories": {
+    "mint": "Token mint events (from zero address)",
+    "burn": "Token burn events (to dead/zero address)",
+    "dex": "Decentralized exchange router — implies a swap",
+    "cex": "Centralized exchange hot wallet — implies deposit/withdraw",
+    "bridge": "Cross-chain bridge — implies a bridge transfer",
+    "lending": "Lending protocol — implies deposit/borrow/repay",
+    "nft-marketplace": "NFT marketplace — implies NFT trade",
+    "airdrop-distributor": "Known airdrop distributor — implies airdrop claim",
+    "faucet": "Testnet faucet (testnet only)",
+    "governance": "Governance contract — implies a vote or proposal",
+    "staking": "Staking / liquid-staking contract",
+    "multisig": "Multisig wallet (e.g. Safe)",
+    "treasury": "Known DAO/project treasury",
+    "unknown": "Unlabeled — defaults to 'transfer' category"
+  }
+}
