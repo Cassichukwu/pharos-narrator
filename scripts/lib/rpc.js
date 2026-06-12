@@ -88,7 +88,7 @@ export async function isContract(url, addr) {
  */
 export async function* getLogsPaged(url, baseFilter, opts = {}) {
   const {
-    pageSize = 2_000,
+    pageSize = 500,
     maxResults = 50_000,
     sleepMs = 50,
   } = opts;
